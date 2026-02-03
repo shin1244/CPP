@@ -2,17 +2,10 @@
 
 int main()
 {
-    int input = 0;
+	int input;
 
-	switch (input)
-	{
-		case 0:
-			std::cout << "Input is zero." << std::endl;
-			break;
-		case 1:
-			std::cout << "Input is one." << std::endl;
-			break;
-		default:
-			break;
+	cin >> input;
+	for (int i = 2; i < 10; i++) {
+		std::cout << i << " * " << input << "=" << i * input << std::endl;
 	}
 }
